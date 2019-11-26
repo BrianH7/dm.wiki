@@ -1,3 +1,2 @@
-Welcome to the dm wiki!<br>
-
-体系结构，图文并茂，说得很透彻，[体系结构说明](https://blog.csdn.net/ever_jw/article/details/103040513)
+![](http://p0.qhimgs4.com/t01319406c1dfaf8f97.jpg)
+<br>
